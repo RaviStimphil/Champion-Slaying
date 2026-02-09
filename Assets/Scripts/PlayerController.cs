@@ -11,6 +11,8 @@ public class PlayerController : MonoBehaviour
     public Rigidbody2D rb; 
     public float moveSpeed;
 
+    public AbilityData skillOne; 
+    public GameObject target; 
     
     // Start is called before the first frame update
     void Start()
@@ -36,6 +38,8 @@ public class PlayerController : MonoBehaviour
         
     }
     public void OnAbility1(){
-
+        foreach(AbilityEffect effect in skillOne.effects){
+            effect.Execute(gameObject, target);
+        }
     }
 }

@@ -444,6 +444,8 @@ MonoBehaviour:
   moveInput: {x: 0, y: 0}
   rb: {fileID: 2020910139}
   moveSpeed: 2300
+  skillOne: {fileID: 11400000, guid: 6deb92ed611263644aac10a5fed95188, type: 2}
+  target: {fileID: 646311263}
 --- !u!212 &2020910142
 SpriteRenderer:
   m_ObjectHideFlags: 0
